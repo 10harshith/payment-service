@@ -96,8 +96,4 @@ public class PaymentOrder {
     public void changeStatus(OrderStatus newStatus) {
         this.status = newStatus;
     }
-
-    public long getAmountMinor() {
-        return 0;
-    }
 }

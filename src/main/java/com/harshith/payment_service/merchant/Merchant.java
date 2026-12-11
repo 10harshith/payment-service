@@ -69,8 +69,4 @@ public class Merchant {
     public void activate() {
         this.active = true;
     }
-
-    public Long getId() {
-        return 0L;
-    }
 }
